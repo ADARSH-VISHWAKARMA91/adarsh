@@ -1,7 +1,8 @@
-﻿# Live site: https://port-tan-ten.vercel.app/ - keep in sync with index.html and sitemap.xml
+﻿# Live site: https://port-gn2e4oim4-adar12.vercel.app/ - keep in sync with index.html and sitemap.xml
 User-agent: *
 Allow: /
 
-Sitemap: https://port-tan-ten.vercel.app/sitemap.xml
+Sitemap: https://port-gn2e4oim4-adar12.vercel.app/sitemap.xml
+
 
 

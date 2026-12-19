@@ -1,5 +1,7 @@
-# Free GitHub Pages site: https://adarsh-vishwakarma91.github.io/ - keep in sync with index.html and sitemap.xml
+﻿# Live site: https://port-tan-ten.vercel.app/ - keep in sync with index.html and sitemap.xml
 User-agent: *
 Allow: /
 
-Sitemap: https://adarsh-vishwakarma91.github.io/sitemap.xml
+Sitemap: https://port-tan-ten.vercel.app/sitemap.xml
+
+
